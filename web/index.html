@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C9 Scout — VALORANT Utility & Operator Scouting</title>
+<style>
+  :root{--bg:#0b0f14;--panel:#121a22;--line:#223041;--gold:#f0b90b;--txt:#e8eef4;--dim:#8b99a8;--acc:#3fbf7f;--red:#ff5f56}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif}
+  header{padding:18px 28px;border-bottom:1px solid var(--line);display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+  header h1{margin:0;font-size:20px;color:var(--gold)}
+  header .sub{color:var(--dim);font-size:13px}
+  .bar{display:flex;gap:14px;padding:14px 28px;border-bottom:1px solid var(--line);flex-wrap:wrap;align-items:center}
+  .bar label{color:var(--dim);font-size:13px}
+  .bar select,.bar input{background:var(--panel);color:var(--txt);border:1px solid var(--line);border-radius:6px;padding:7px 10px;font-size:14px}
+  .bar input{width:150px}
+  main{display:grid;grid-template-columns:minmax(480px,1.2fr) minmax(360px,1fr);gap:20px;padding:20px 28px}
+  @media(max-width:980px){main{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+  .card h2{margin:0 0 6px;font-size:16px}
+  .ev{color:var(--dim);font-size:13px;margin-bottom:10px}
+  .ev b{color:var(--gold)}
+  canvas{width:100%;background:#0e1620;border:1px solid var(--line);border-radius:8px}
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line)}
+  th{color:var(--dim);font-weight:600}
+  td b{color:var(--gold)}
+  .badge{display:inline-block;background:#16313f;color:#7fd7ff;border-radius:4px;padding:1px 7px;font-size:12px;margin-left:6px}
+  .insight{border-left:3px solid var(--gold);padding:8px 12px;margin:8px 0;background:#151d12;border-radius:0 6px 6px 0;font-size:14px}
+  footer{padding:16px 28px;color:var(--dim);font-size:12.5px;border-top:1px solid var(--line)}
+  .kv{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+  .kv div{background:#0e1620;border:1px solid var(--line);border-radius:6px;padding:6px 10px;font-size:13px}
+  .kv span{color:var(--gold);font-weight:700}
+</style>
+</head>
+<body>
+<header>
+  <h1>C9 Scout</h1>
+  <div class="sub">VALORANT utility placement & Operator profiling for Cloud9 · JetBrains × Cloud9 Hackathon 2026</div>
+</header>
+
+<div class="bar">
+  <label>Team <select id="team"></select></label>
+  <label>Ability <select id="ability"></select></label>
+  <label>Min events <input id="min" type="number" value="5" min="1"></label>
+  <label>Opponent search <input id="opp" placeholder="e.g. FURIA"></label>
+  <span class="sub" id="loading">loading…</span>
+</div>
+
+<main>
+  <section class="card">
+    <h2 id="mapTitle">Utility placement heatmap</h2>
+    <div class="ev" id="mapEv"></div>
+    <canvas id="map" width="720" height="540"></canvas>
+    <div class="insight" id="mapInsight">—</div>
+  </section>
+
+  <section class="card">
+    <h2>Operator tendency</h2>
+    <div class="ev" id="opEv">evidence: rounds & series analyzed</div>
+    <table id="opTable">
+      <thead><tr><th>Team</th><th>Weapon</th><th>Player</th><th>Events</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <div class="insight" id="opInsight">—</div>
+
+    <h2 style="margin-top:22px">Evidence & dataset</h2>
+    <div class="kv" id="ev"></div>
+  </section>
+</main>
+
+<footer>
+  Data: official GRID telemetry (Sky's The Limit 2026 starter pack, 857 series) — not redistributed by this tool.
+  Every number on screen shows its sample size. Built with Python (analysis) + JetBrains PyCharm tooling.
+</footer>
+
+<script>
+const $=s=>document.querySelector(s);
+let HEAT={}, OP=null, EVID=null;
+const ABILITY_LABELS={};
+
+async function load(){
+  const [h,o,e]=await Promise.all([
+    fetch('data/heatmap.json').then(r=>r.json()),
+    fetch('data/operator.json').then(r=>r.json()).catch(()=>null),
+    fetch('data/evidence.json').then(r=>r.json()).catch(()=>null)
+  ]);
+  HEAT=h; OP=o; EVID=e;
+  fillTeams(); draw();
+  $('#loading').textContent='ready · '+Object.keys(h).length+' teams indexed';
+}
+function fillTeams(){
+  const sel=$('#team');
+  const teams=Object.keys(HEAT).sort((a,b)=>{
+    const ca=a.toLowerCase().includes('cloud9')?0:1, cb=b.toLowerCase().includes('cloud9')?0:1;
+    if(ca!==cb)return ca-cb; return a.localeCompare(b);
+  });
+  sel.innerHTML=teams.map(t=>`<option>${t}</option>`).join('');
+  if(teams.includes('Cloud9'))sel.value='Cloud9';
+  updAbilities();
+  sel.onchange=()=>{updAbilities();draw()};
+  $('#ability').onchange=draw;
+  $('#min').oninput=draw;
+  $('#opp').oninput=draw;
+}
+function updAbilities(){
+  const t=$('#team').value, ab=$('#ability');
+  const set=Object.keys(HEAT[t]||{});
+  ab.innerHTML='<option value="">(all)</option>'+set.map(a=>`<option>${a}</option>`).join('');
+}
+function draw(){
+  const t=$('#team').value;
+  const min=parseInt($('#min').value||'1',10);
+  let entries=Object.entries(HEAT[t]||{}).filter(([,v])=>v.total>=min);
+  const only=$('#ability').value;
+  if(only)entries=entries.filter(([k])=>k===only);
+  entries.sort((a,b)=>b[1].total-a[1].total);
+
+  const total=entries.reduce((s,[,v])=>s+v.total,0);
+  const series=new Set(); entries.forEach(([,v])=>{}); // series per team below
+  const teamSeries=new Set(Object.values(HEAT[t]||{}).map(v=>v.series));
+  $('#mapTitle').textContent='Utility placement — '+t;
+  $('#mapEv').innerHTML=`evidence: <b>${total}</b> cast events · <b>${entries.length}</b> abilities (≥${min} events) · <b>${teamSeries.size}</b> series in dataset`;
+  $('#mapInsight').textContent = entries.length
+    ? `${t} most often uses ${entries[0][0]} — ${entries[0][1].total} casts, ${Math.round(100*entries[0][1].total/total)}% of placeable utility on record.`
+    : 'No ability meets the minimum-events threshold.';
+
+  const c=$('#map'), ctx=c.getContext('2d');
+  ctx.fillStyle='#0e1620'; ctx.fillRect(0,0,c.width,c.height);
+  // grid
+  ctx.strokeStyle='#1a2735';
+  for(let i=1;i<10;i++){ctx.beginPath();ctx.moveTo(i*c.width/10,0);ctx.lineTo(i*c.width/10,c.height);ctx.stroke();
+    ctx.beginPath();ctx.moveTo(0,i*c.height/10);ctx.lineTo(c.width,i*c.height/10);ctx.stroke();}
+  if(!entries.length){ctx.fillStyle='#8b99a8';ctx.font='16px sans-serif';ctx.fillText('no events match the filter',24,36);return;}
+  // gather global bounds across ALL teams for a stable canvas coordinate system
+  let xmin=1e9,xmax=-1e9,ymin=1e9,ymax=-1e9;
+  for(const tk of Object.keys(HEAT))for(const [,v] of Object.entries(HEAT[tk])){
+    xmin=Math.min(xmin,v.x_min);xmax=Math.max(xmax,v.x_max);ymin=Math.min(ymin,v.y_min);ymax=Math.max(ymax,v.y_max);
+  }
+  const pad=40, sx=v=>pad+(v-xmin)/(xmax-xmin+1e-9)*(c.width-2*pad);
+  const sy=v=>c.height-pad-(v-ymin)/(ymax-ymin+1e-9)*(c.height-2*pad);
+  const maxT=Math.max(...entries.map(([,v])=>v.total));
+  for(const [name,v] of entries){
+    const alpha=0.15+0.85*(v.total/maxT);
+    for(const p of (v.points_sample||[])){
+      const g=ctx.createRadialGradient(sx(p[0]),sy(p[1]),2,sx(p[0]),sy(p[1]),16);
+      g.addColorStop(0,`rgba(240,185,11,${alpha*0.9})`);
+      g.addColorStop(1,'rgba(240,185,11,0)');
+      ctx.fillStyle=g; ctx.beginPath(); ctx.arc(sx(p[0]),sy(p[1]),16,0,7); ctx.fill();
+    }
+    // centroid marker
+    ctx.fillStyle='#f0b90b'; ctx.beginPath(); ctx.arc(sx(v.centroid[0]),sy(v.centroid[1]),4,0,7); ctx.fill();
+  }
+  drawOp();
+}
+function drawOp(){
+  const tb=$('#opTable tbody');
+  if(!OP||!OP.teams){tb.innerHTML='<tr><td colspan="4">operator scan pending / unavailable</td></tr>';return;}
+  const q=($('#opp').value||'').toLowerCase();
+  const rows=[];
+  for(const [team,byW] of Object.entries(OP.teams))
+    for(const [weapon,players] of Object.entries(byW))
+      for(const [p,n] of Object.entries(players))
+        rows.push([team,weapon,p,n]);
+  rows.sort((a,b)=>b[3]-a[3]);
+  const vis=rows.filter(r=>!q||r[0].toLowerCase().includes(q)).slice(0,14);
+  tb.innerHTML=vis.map(r=>`<tr><td>${r[0]}</td><td><b>${r[1]}</b></td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('')||'<tr><td colspan="4">no matches</td></tr>';
+  $('#opEv').innerHTML=`evidence: <b>${OP.rounds_indexed}</b> rounds · <b>${OP.series_scanned}</b> series scanned`;
+  if(vis.length)$('#opInsight').textContent=`${vis[0][0]} — ${vis[0][2]} is the heaviest ${vis[0][1]} user on record (${vis[0][3]} events).`;
+}
+function drawEvidence(){
+  const e=EVID||{};
+  $('#ev').innerHTML=[
+    ['series',e.series_total??857],
+    ['ability supplements',e.ability_supplements??856],
+    ['teams in heatmap',Object.keys(HEAT).length],
+    ['operator rounds',OP?OP.rounds_indexed:'pending']
+  ].map(([k,v])=>`<div>${k}: <span>${v}</span></div>`).join('');
+}
+load().then(()=>{drawEvidence();});
+</script>
+</body>
+</html>

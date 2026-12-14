@@ -1,0 +1,2248 @@
+{
+  "teams": {
+    "Evil Geniuses": {
+      "Operator": {
+        "yay": 64,
+        "NaturE": 10,
+        "icy": 36,
+        "supamen": 21,
+        "Derrek": 10
+      },
+      "Odin": {
+        "NaturE": 15,
+        "icy": 5,
+        "Derrek": 4
+      }
+    },
+    "LOUD (1)": {
+      "Operator": {
+        "DGZ": 78,
+        "v1nNy": 6,
+        "cauanzin": 6,
+        "tuyz": 13,
+        "pANcada": 4,
+        "RobbieBk": 2,
+        "Virtyy": 52
+      }
+    },
+    "2GAME eSports": {
+      "Operator": {
+        "silentzz": 32,
+        "gobera": 4,
+        "askia": 15,
+        "Lz": 4,
+        "PxS": 4,
+        "pryze": 4,
+        "spikeziN": 2
+      },
+      "Odin": {
+        "Lz": 2,
+        "silentzz": 8
+      }
+    },
+    "NRG": {
+      "Operator": {
+        "FNS": 6,
+        "mada": 93,
+        "Ethan": 25,
+        "Verno": 2,
+        "s0m": 10,
+        "skuba": 6,
+        "brawk": 1
+      },
+      "Odin": {
+        "brawk": 95,
+        "s0m": 24,
+        "skuba": 12,
+        "Ethan": 10,
+        "mada": 2
+      }
+    },
+    "KRÜ Esports": {
+      "Operator": {
+        "adverso": 4,
+        "keznitdeuS": 47,
+        "Melser": 12,
+        "Shyy": 20,
+        "Mazino": 4,
+        "Dantedeu5": 4
+      },
+      "Odin": {
+        "Melser": 6,
+        "keznitdeuS": 4,
+        "Mazino": 2
+      }
+    },
+    "Sentinels": {
+      "Operator": {
+        "johnqt": 10,
+        "zekken": 63,
+        "Zellsis": 32,
+        "bang": 8,
+        "N4RRATE": 3
+      },
+      "Odin": {
+        "Zellsis": 6,
+        "N4RRATE": 14,
+        "zekken": 3,
+        "bang": 4,
+        "johnqt": 12
+      }
+    },
+    "100 Thieves": {
+      "Operator": {
+        "Boostio": 4,
+        "Cryo": 77,
+        "Asuna": 8,
+        "Zander": 8,
+        "eeiu": 4,
+        "Kess": 2
+      },
+      "Odin": {
+        "Kess": 26,
+        "Zander": 2,
+        "Cryo": 2
+      }
+    },
+    "FURIA": {
+      "Operator": {
+        "havoc": 4,
+        "raafa": 6,
+        "khalil": 4,
+        "mwzera": 2,
+        "pryze": 4,
+        "Palla": 2,
+        "Urango": 5,
+        "Heat": 10,
+        "adverso": 1
+      },
+      "Odin": {
+        "pryze": 1,
+        "adverso": 16,
+        "Heat": 2,
+        "tuyz": 2,
+        "Urango": 1
+      }
+    },
+    "Leviatán Esports": {
+      "Operator": {
+        "tex": 30,
+        "C0M": 9,
+        "Demon1": 11,
+        "kiNgg": 34,
+        "Sato": 28,
+        "okeanos": 8
+      },
+      "Odin": {
+        "C0M": 50,
+        "okeanos": 2,
+        "Sato": 1
+      }
+    },
+    "Cloud9": {
+      "Operator": {
+        "v1c": 10,
+        "mitch": 10,
+        "OXY": 81,
+        "Xeppaa": 4,
+        "neT": 8
+      },
+      "Odin": {
+        "neT": 2,
+        "v1c": 2
+      }
+    },
+    "G2 Esports": {
+      "Operator": {
+        "trent": 38,
+        "JonahP": 34,
+        "leaf": 49,
+        "JAWGEMO": 136,
+        "valyn": 24,
+        "Player 1": 3,
+        "BABYBAY": 40
+      },
+      "Odin": {
+        "JonahP": 18,
+        "leaf": 10,
+        "JAWGEMO": 2,
+        "trent": 10,
+        "valyn": 4,
+        "BABYBAY": 2
+      }
+    },
+    "MIBR (1)": {
+      "Operator": {
+        "aspas": 177,
+        "xenom": 44,
+        "nzr": 4,
+        "artzin": 12,
+        "cortezia": 8,
+        "Verno": 18
+      },
+      "Odin": {
+        "cortezia": 5,
+        "Verno": 8
+      }
+    },
+    "MIBR (2)": {
+      "Operator": {
+        "sayuri": 46,
+        "melissa": 58,
+        "jubs": 6,
+        "srN": 62,
+        "jelly": 9,
+        "hehehellen": 2,
+        "bstrdd": 98,
+        "lissA": 22,
+        "conir": 8,
+        "waved": 37,
+        "mizzy": 8
+      },
+      "Odin": {
+        "jelly": 2,
+        "srN": 3,
+        "bstrdd": 5,
+        "melissa": 21,
+        "lissA": 2
+      }
+    },
+    "Kiwizitos": {
+      "Operator": {
+        "Setrez": 6
+      }
+    },
+    "Caramelin": {
+      "Operator": {
+        "Natasha05": 2,
+        "mizzy": 2,
+        "akamee": 4
+      }
+    },
+    "GG GC": {
+      "Operator": {
+        "luiza": 6,
+        "kaah": 2,
+        "nonee": 24,
+        "blu": 2
+      }
+    },
+    "Corinthians Esports (2)": {
+      "Operator": {
+        "Krysme": 8,
+        "lissA": 2,
+        "wintery": 26,
+        "m4nd": 1,
+        "Shyz": 4,
+        "Shizue": 2,
+        "vii": 2
+      },
+      "Odin": {
+        "lissA": 2,
+        "Shyz": 9,
+        "m4nd": 2
+      }
+    },
+    "Team Liquid Visa": {
+      "Odin": {
+        "bizerra": 4,
+        "daiki": 8,
+        "jelly": 2
+      },
+      "Operator": {
+        "joojina": 35,
+        "bstrdd": 45,
+        "daiki": 53,
+        "jelly": 253,
+        "bizerra": 74,
+        "isaa": 24,
+        "nonee": 2,
+        "Krysme": 2
+      }
+    },
+    "Team Leveling": {
+      "Operator": {
+        "isa1": 6,
+        "gabiTe": 4,
+        "Misty": 2
+      }
+    },
+    "Vila das Flores V2": {
+      "Operator": {
+        "Lendary": 6,
+        "lua c": 2,
+        "gabe": 19,
+        "phobia": 2,
+        "Albaladejo": 10
+      }
+    },
+    "Zen Esports (2)": {
+      "Operator": {
+        "Tconda": 10,
+        "vii": 19,
+        "kalitA": 8,
+        "azul": 12,
+        "Crona": 2,
+        "Naxa": 19,
+        "Akame2": 10
+      },
+      "Odin": {
+        "Tconda": 2
+      }
+    },
+    "Prasso Clan": {
+      "Operator": {
+        "Valu": 1
+      }
+    },
+    "Las Cabras GC": {
+      "Operator": {
+        "Hinatita": 53,
+        "patitop": 14,
+        "yuna": 29,
+        "Karidana": 6,
+        "reshi": 2,
+        "asiaa": 3,
+        "Gelatycat": 6,
+        "miwa": 4
+      }
+    },
+    "University War": {
+      "Operator": {
+        "freya": 11,
+        "Tok1o": 45,
+        "Theozy": 5,
+        "Naxa": 9,
+        "Saikiwi": 33,
+        "Lynn2": 8,
+        "phobia": 2,
+        "Bvlenn": 4,
+        "miauu": 8,
+        "Morita": 5,
+        "bae": 2,
+        "isse": 6
+      },
+      "Odin": {
+        "Naxa": 4
+      }
+    },
+    "Leviatan": {
+      "Operator": {
+        "nicky1": 11,
+        "waved": 66,
+        "Ponix": 5,
+        "antg": 4,
+        "romi": 4,
+        "freya": 16,
+        "Prix": 21,
+        "yuna": 35,
+        "nicky": 9
+      },
+      "Odin": {
+        "Ponix": 17,
+        "antg": 6,
+        "nicky1": 4,
+        "freya": 2
+      }
+    },
+    "MIX": {
+      "Operator": {
+        "Thommy": 12,
+        "Hotvru": 1,
+        "setrexz": 9,
+        "awus": 2
+      }
+    },
+    "HellGuardians Esports": {
+      "Operator": {
+        "Flowih": 28,
+        "Vazaga": 2
+      }
+    },
+    "Bon Bon Bum": {
+      "Operator": {
+        "Liz": 8,
+        "LauGuz": 17,
+        "Atisca": 46,
+        "BUFFALA": 20,
+        "GuterWoman": 4,
+        "Yanbry": 3,
+        "Anadangel": 2,
+        "CHURRITOS": 49,
+        "Kyujin": 6,
+        "Karen": 4,
+        "Morgan1": 7,
+        "KamiConK": 4,
+        "Lynxz": 18,
+        "Lichi": 2
+      },
+      "Odin": {
+        "Chips": 10,
+        "vAly": 2
+      }
+    },
+    "Nos Sweat Blossom": {
+      "Operator": {
+        "Miffy": 14,
+        "Vale": 58,
+        "Yanbry": 8,
+        "vAly": 2,
+        "Karen": 2,
+        "ary": 7,
+        "Trendy": 2,
+        "Levy": 32,
+        "JuW": 6,
+        "ChloeZerA": 22,
+        "abruX": 2,
+        "DrealeXJ": 4,
+        "Aria2": 3
+      },
+      "Odin": {
+        "Vale": 4,
+        "ChloeZerA": 18,
+        "Levy": 2
+      }
+    },
+    "Akave Esports": {
+      "Operator": {
+        "Lied": 22,
+        "LiNLiN": 6,
+        "oasis": 1,
+        "Tastyy": 109,
+        "Dano": 15,
+        "Ivy": 11,
+        "Tura": 11,
+        "Wire": 16
+      },
+      "Odin": {
+        "Lied": 17,
+        "Ivy": 17,
+        "LiNLiN": 5,
+        "Tastyy": 21,
+        "Dano": 21,
+        "Tura": 2
+      }
+    },
+    "Antares Esports": {
+      "Operator": {
+        "Atisca": 44,
+        "wanheda": 5,
+        "Kyujin": 2,
+        "Nezha": 2
+      }
+    },
+    "KTANA GC": {
+      "Operator": {
+        "Miku": 14,
+        "Asomy": 4,
+        "Saab": 6,
+        "Lynxz": 6
+      }
+    },
+    "VISA KRÜ Blaze": {
+      "Operator": {
+        "dods": 154,
+        "biazik": 45,
+        "conir": 21,
+        "micaela": 28,
+        "mmonch": 16,
+        "Tok1o": 73,
+        "Ponix": 18,
+        "antg": 20,
+        "None": 28
+      },
+      "Odin": {
+        "conir": 8,
+        "micaela": 20,
+        "biazik": 4,
+        "Ponix": 23,
+        "Tok1o": 2
+      }
+    },
+    "Team Falcons Vega": {
+      "Operator": {
+        "mary": 39,
+        "enerii": 64,
+        "Alexy": 26,
+        "Kamiyu": 7,
+        "madv": 11
+      },
+      "Odin": {
+        "Alexy": 1
+      }
+    },
+    "Precision Power Quickness": {
+      "Operator": {
+        "Sleepycakey": 21,
+        "oreopheliaa": 2,
+        "Xeunayy": 4,
+        "Sampphire": 7,
+        "cass": 1
+      }
+    },
+    "ascend": {
+      "Operator": {
+        "grahams": 6,
+        "capriciouS": 4,
+        "kon": 8,
+        "piety": 10
+      }
+    },
+    "LUX GC": {
+      "Operator": {
+        "hibari": 2,
+        "zylina": 8,
+        "rari": 2
+      }
+    },
+    "FULL SENSE Catz": {
+      "Operator": {
+        "Angelaufey": 4
+      }
+    },
+    "LILAX": {
+      "Operator": {
+        "Microo": 7
+      }
+    },
+    "MYVRA": {
+      "Operator": {
+        "JenNy": 19,
+        "Vefa": 4,
+        "Sam2": 9,
+        "JuW": 6,
+        "Wire": 20,
+        "LauGuz": 2,
+        "Shotoo": 6,
+        "Camii": 4,
+        "Andrehs": 2,
+        "Lalambona": 1,
+        "Ellie": 2,
+        "Naia": 2
+      },
+      "Odin": {
+        "JuW": 1,
+        "Ellie": 1,
+        "Andrehs": 2
+      }
+    },
+    "1UP Esports": {
+      "Operator": {
+        "Fire": 6
+      }
+    },
+    "Stellae Gaming (2)": {
+      "Operator": {
+        "isa1": 6,
+        "mandyT": 8,
+        "ripmeL": 2,
+        "mandy": 20
+      },
+      "Odin": {
+        "Shizue": 9,
+        "isa1": 3,
+        "gabiTe": 2
+      }
+    },
+    "Ainda estamos aqui": {
+      "Operator": {
+        "lule": 10,
+        "bia": 6,
+        "gabiTe": 4,
+        "Shizue": 2,
+        "Ender2": 2
+      }
+    },
+    "2Game": {
+      "Operator": {
+        "nonee": 81,
+        "kaah": 2,
+        "allie": 8,
+        "blu": 12,
+        "luiza": 7,
+        "m4nd": 6
+      },
+      "Odin": {
+        "blu": 4,
+        "allie": 4
+      }
+    },
+    "RET": {
+      "Operator": {
+        "Natasha05": 6,
+        "Lendary": 26,
+        "patip": 2,
+        "mizzy": 4
+      }
+    },
+    "Catnappers": {
+      "Operator": {
+        "lylac": 6,
+        "angle": 10
+      },
+      "Odin": {
+        "angle": 2
+      }
+    },
+    "Shopify Rebellion Gold": {
+      "Operator": {
+        "dodonut": 189,
+        "Noia": 73,
+        "sarah": 17,
+        "alexis": 30,
+        "meL": 19,
+        "lidyuh": 6
+      },
+      "Odin": {
+        "sarah": 97,
+        "alexis": 15,
+        "meL": 17,
+        "Noia": 25,
+        "dodonut": 6,
+        "lidyuh": 1
+      }
+    },
+    ":3": {
+      "Operator": {
+        "Iceey": 30,
+        "Aniemal": 10,
+        "cyn": 14,
+        "Sliicyy": 2,
+        "habibti": 6,
+        "LunaFox": 14,
+        "Elab0rate": 41,
+        "Kestrel": 11,
+        "BlueOwl": 18,
+        "Raven Rawr": 5
+      },
+      "Odin": {
+        "LunaFox": 6,
+        "Sliicyy": 4,
+        "cyn": 16,
+        "habibti": 2,
+        "Aniemal": 2,
+        "BlueOwl": 4
+      }
+    },
+    "Hakikimori GC ": {
+      "Odin": {
+        "aeri": 6,
+        "AngeI": 1,
+        "seal1": 1,
+        "bunnybee": 2,
+        "korosu": 4,
+        "calsushi": 9,
+        "terror": 1
+      },
+      "Operator": {
+        "AngeI": 2,
+        "colby": 2,
+        "cia": 1,
+        "seal1": 3,
+        "bunnybee": 47,
+        "terror": 12,
+        "nmutuA": 4,
+        "oranges": 3,
+        "calsushi": 8,
+        "korosu": 2
+      }
+    },
+    "Teevee": {
+      "Odin": {
+        "irene": 2,
+        "battison": 2,
+        "ennui": 6,
+        "qrthur": 11,
+        "mizubabe": 2,
+        "harper": 2
+      },
+      "Operator": {
+        "kyedae": 4,
+        "ennui": 65,
+        "irene": 10,
+        "Ieah": 8,
+        "battison": 22,
+        "mizubabe": 2,
+        "sarie": 12,
+        "sabooboo": 2,
+        "harper": 11,
+        "qrthur": 2,
+        "Leah2": 4
+      }
+    },
+    "Wadada": {
+      "Operator": {
+        "femboy": 24,
+        "StarBound": 343,
+        "joona": 24,
+        "PowerPixele": 31,
+        "Australis": 14,
+        "stayval": 13
+      },
+      "Odin": {
+        "Australis": 5,
+        "PowerPixele": 58,
+        "femboy": 22,
+        "joona": 6,
+        "StarBound": 1
+      }
+    },
+    "Berzerkers Dawn": {
+      "Operator": {
+        "abbie2k": 2,
+        "battison": 36,
+        "iraa": 8,
+        "harper": 6,
+        "liv": 6,
+        "maddiee": 3
+      }
+    },
+    "Evolution": {
+      "Operator": {
+        "Cloudzzys": 4,
+        "gabby": 6,
+        "novaa": 2
+      }
+    },
+    "FlyQuest Red": {
+      "Operator": {
+        "Bob": 45,
+        "L4CE": 10,
+        "BOT9": 8,
+        "aluvily": 12,
+        "evv": 16,
+        "theia": 16,
+        "sonder": 4,
+        "kora": 2,
+        "melya": 45,
+        "edith": 121,
+        "Jazzyk1ns": 25
+      },
+      "Odin": {
+        "evv": 12,
+        "melya": 6
+      }
+    },
+    "YFP X": {
+      "Odin": {
+        "melya": 7,
+        "misu": 2,
+        "scaryshark": 8,
+        "glowstick": 42,
+        "K0rupt": 4
+      },
+      "Operator": {
+        "melya": 52,
+        "edith": 8,
+        "BOT8": 4,
+        "scaryshark": 21,
+        "zoriental": 26,
+        "misu": 4,
+        "CHAROD": 22,
+        "K0rupt": 6,
+        "glowstick": 4
+      }
+    },
+    "kessoku band": {
+      "Operator": {
+        "panday": 2,
+        "kora": 13,
+        "Bahzar": 10
+      },
+      "Odin": {
+        "panday": 2
+      }
+    },
+    "Aussie & Friends": {
+      "Operator": {
+        "marceline": 22,
+        "Jazzyk1ns": 34,
+        "lidyuh": 8,
+        "Slandy": 18,
+        "riv": 4
+      },
+      "Odin": {
+        "marceline": 2,
+        "riv": 4,
+        "Slandy": 12
+      }
+    },
+    "Prosperity X": {
+      "Operator": {
+        "adoluvr38": 8,
+        "gracious": 4
+      },
+      "Odin": {
+        "Luna4": 20,
+        "gracious": 2
+      }
+    },
+    "Teddy Tactics": {
+      "Operator": {
+        "oranges": 4,
+        "Logic": 2,
+        "KestreI": 7,
+        "caya1": 4,
+        "ariaa": 4
+      }
+    },
+    "Overkill": {
+      "Operator": {
+        "vanitas": 5
+      }
+    },
+    "Fisher Fumblers": {
+      "Operator": {
+        "Ballooncat": 12,
+        "Sekkya": 2,
+        "nmutuA": 2,
+        "Maryna": 2
+      },
+      "Odin": {
+        "nmutuA": 2,
+        "korosu": 2
+      }
+    },
+    "Ghost Gaming": {
+      "Operator": {
+        "vanitas": 46,
+        "bunnybee": 24,
+        "KETARYS": 4,
+        "yunie": 19,
+        "miyara": 12,
+        "edith": 25,
+        "avery": 2,
+        "cuteasa": 6,
+        "gia": 10,
+        "evil eli": 14,
+        "sarie": 23,
+        "khaleesi": 15
+      },
+      "Odin": {
+        "KETARYS": 11,
+        "yunie": 6,
+        "miyara": 21,
+        "avery": 5,
+        "khaleesi": 12,
+        "vanitas": 2,
+        "evil eli": 6,
+        "gia": 4,
+        "sarie": 2
+      }
+    },
+    "EOTO": {
+      "Operator": {
+        "MyoH4nN": 45,
+        "FullMoon": 2,
+        "GGonyaK": 8,
+        "koyori": 6,
+        "onni": 29,
+        "yuzu": 14,
+        "iffy": 2
+      },
+      "Odin": {
+        "koyori": 6,
+        "iffy": 2
+      }
+    },
+    "DRX Changers": {
+      "Operator": {
+        "Ache": 13,
+        "Dia": 13,
+        "SereNa1": 28,
+        "R4M": 4,
+        "miya1": 8
+      },
+      "Odin": {
+        "R4M": 1
+      }
+    },
+    "FENNEL HOTELAVA": {
+      "Operator": {
+        "miNt": 31,
+        "Yamzzi": 6,
+        "suzu2": 39,
+        "YuRinChi": 14,
+        "Moco": 13,
+        "SereNa1": 21
+      },
+      "Odin": {
+        "YuRinChi": 3,
+        "UR": 1
+      }
+    },
+    "Ninetails": {
+      "Operator": {
+        "DaNa": 25,
+        "EveR": 10,
+        "Dannn": 4,
+        "332": 48,
+        "FullMoon": 8,
+        "h4ste": 3,
+        "Quest": 37,
+        "Kaoru": 14,
+        "M1nYu": 3,
+        "HaR1": 2,
+        "ReZet": 22
+      },
+      "Odin": {
+        "HaR1": 3,
+        "M1nYu": 1
+      }
+    },
+    "CNE GC": {
+      "Operator": {
+        "Xzin": 2,
+        "Xyth3a": 2
+      }
+    },
+    "Paper Rex": {
+      "Operator": {
+        "something": 42,
+        "d4v41": 8,
+        "Jinggg": 3
+      },
+      "Odin": {
+        "f0rsakeN": 16,
+        "something": 4,
+        "PatMen": 4,
+        "Jinggg": 2
+      }
+    },
+    "Team Heretics": {
+      "Operator": {
+        "benjyfishy": 2,
+        "Wo0t": 8,
+        "RieNs": 2
+      }
+    },
+    "Bilibili Gaming": {
+      "Operator": {
+        "whzy": 14,
+        "rushia": 1,
+        "nephh": 2
+      }
+    },
+    "Gen.G": {
+      "Operator": {
+        "t3xture": 56,
+        "Ash": 4,
+        "Munchkin": 6,
+        "Foxy9": 6
+      },
+      "Odin": {
+        "Ash": 2
+      }
+    },
+    "WOLVES ESPORTS": {
+      "Operator": {
+        "Yuicaw": 7,
+        "juicy": 18,
+        "Spring": 4,
+        "Lysoar": 2,
+        "SiuFatBB": 6
+      },
+      "Odin": {
+        "SiuFatBB": 10,
+        "juicy": 2,
+        "Spring": 2
+      }
+    },
+    "Team Liquid": {
+      "Operator": {
+        "penny": 4,
+        "Serial": 2
+      }
+    },
+    "Xi Lai Gaming": {
+      "Odin": {
+        "happywei": 2
+      },
+      "Operator": {
+        "coconut": 4,
+        "happywei": 5,
+        "Rarga": 2
+      }
+    },
+    "Rex Regum Qeon": {
+      "Operator": {
+        "Jemkin": 2,
+        "Monyet": 2
+      },
+      "Odin": {
+        "crazyguy": 4,
+        "Monyet": 2
+      }
+    },
+    "BLVKHVND": {
+      "Odin": {
+        "berryx": 2,
+        "Lateu": 6
+      },
+      "Operator": {
+        "mimier": 2,
+        "berryx": 6,
+        "Lateu": 4,
+        "wens": 2
+      }
+    },
+    "SK Nebula": {
+      "Operator": {
+        "Joliinaa": 241,
+        "Liza": 24,
+        "jademwah": 4,
+        "PuriTy": 1,
+        "fluxxy": 28,
+        "rezq": 21,
+        "Thuy": 5
+      },
+      "Odin": {
+        "Liza": 3,
+        "fluxxy": 15,
+        "Thuy": 2
+      }
+    },
+    "Karmine Corp GC": {
+      "Operator": {
+        "Glance": 24,
+        "alkyia": 113,
+        "safiaa": 39,
+        "anesilia": 16,
+        "Jiex": 17
+      }
+    },
+    "Twisted Minds Orchid": {
+      "Operator": {
+        "lexa1": 10,
+        "Leen1": 108,
+        "Sucette": 2,
+        "htm": 6,
+        "tokameite": 18,
+        "Marti": 8,
+        "grahams": 15,
+        "ness2": 8,
+        "Lateu": 2,
+        "sarah": 7,
+        "misu": 6
+      },
+      "Odin": {
+        "tokameite": 13,
+        "lexa1": 2,
+        "htm": 2,
+        "Lateu": 2,
+        "sarah": 2
+      }
+    },
+    "Fnatic": {
+      "Odin": {
+        "Kaajak": 4,
+        "Crashies": 8,
+        "Boaster": 12,
+        "Chronicle": 6,
+        "Alfajer": 2
+      },
+      "Operator": {
+        "Crashies": 11,
+        "Alfajer": 22,
+        "Kaajak": 39,
+        "Chronicle": 9,
+        "Boaster": 10
+      }
+    },
+    "GIANTX (2)": {
+      "Operator": {
+        "Smurfette": 59,
+        "ness2": 14,
+        "Nami": 7,
+        "sarah": 6,
+        "Eva": 4,
+        "Toki": 6,
+        "ellie": 3,
+        "adora": 39,
+        "Anva": 74,
+        "Anita": 9,
+        "Jduh": 20,
+        "jademwah": 11
+      },
+      "Odin": {
+        "jademwah": 102,
+        "Anita": 6,
+        "Jduh": 4,
+        "adora": 2,
+        "Anva": 3
+      }
+    },
+    "G2 Gozen": {
+      "Odin": {
+        "amy": 4,
+        "Vania": 2,
+        "mimi": 2,
+        "Akita": 2,
+        "Petra": 4,
+        "Eva": 12
+      },
+      "Operator": {
+        "amy": 70,
+        "Akita": 72,
+        "mimi": 37,
+        "Petra": 2,
+        "Vania": 15,
+        "Eva": 27
+      }
+    },
+    "Polar Squad Esports": {
+      "Operator": {
+        "Xaan": 6,
+        "Znyykk": 19,
+        "awus": 29,
+        "siNgg": 7,
+        "Thommy": 5,
+        "Nori2": 6,
+        "mikuzin": 6,
+        "Naxa": 44,
+        "Tconda": 36,
+        "Mawyk": 6,
+        "Bvlenn": 7,
+        "kalitA": 6
+      },
+      "Odin": {
+        "awus": 2,
+        "Znyykk": 2
+      }
+    },
+    "Fusion X": {
+      "Operator": {
+        "Vols": 6,
+        "Kyujin": 6,
+        "Miku": 13,
+        "Camii": 4,
+        "ChloeZerA": 4,
+        "andi": 2
+      }
+    },
+    "Legiowon": {
+      "Operator": {
+        "Moi1": 6,
+        "Navi": 14,
+        "Fire": 2,
+        "Lichi": 2,
+        "aileen": 3
+      }
+    },
+    "Gold Evictix": {
+      "Operator": {
+        "Pinky D": 9,
+        "Lupe": 1,
+        "Amelist": 2
+      },
+      "Odin": {
+        "Mawyk": 4,
+        "Pinky D": 2
+      }
+    },
+    "Team Brave Soldiers (2)": {
+      "Operator": {
+        "Lendary": 42,
+        "Natasha05": 10,
+        "Albaladejo": 4,
+        "mizzy": 2
+      },
+      "Odin": {
+        "patip": 2
+      }
+    },
+    "SOLEIL GAMING GC": {
+      "Operator": {
+        "Healing": 11,
+        "luckyy": 2,
+        "Rey1": 4,
+        "Amaebi": 2
+      },
+      "Odin": {
+        "Healing": 2,
+        "Mochirrrr": 4
+      }
+    },
+    "REIGNITE Lily": {
+      "Operator": {
+        "nekop4nch": 8,
+        "Zodiac2": 20,
+        "UR": 13,
+        "maripo": 4,
+        "HakuNa": 2
+      },
+      "Odin": {
+        "HakuNa": 2,
+        "maripo": 25,
+        "Zodiac2": 4
+      }
+    },
+    "Delight GC": {
+      "Operator": {
+        "Yuno1": 23,
+        "ID0": 2
+      }
+    },
+    "Meteor": {
+      "Operator": {
+        "Dia": 32,
+        "ninnikumrn": 22,
+        "daf": 11,
+        "DOHEE": 11
+      },
+      "Odin": {
+        "DOHEE": 4
+      }
+    },
+    "Sasanqua": {
+      "Operator": {
+        "Fav0r": 16,
+        "PingSonG": 8,
+        "Neu": 4,
+        "ProMetheus": 2,
+        "5nzalez": 18,
+        "Ayanami": 14
+      }
+    },
+    "KISS": {
+      "Operator": {
+        "soko": 1,
+        "s0nsuZ": 14,
+        "sumii": 2
+      },
+      "Odin": {
+        "sumii": 2
+      }
+    },
+    "Divine ": {
+      "Odin": {
+        "kyi": 3
+      }
+    },
+    "Ballerina Cappucina": {
+      "Operator": {
+        "Ivy1": 8,
+        "Destiny1": 2
+      }
+    },
+    "TSG GC": {
+      "Odin": {
+        "tiff": 6
+      },
+      "Operator": {
+        "tiff": 2
+      }
+    },
+    "Curralzinho": {
+      "Operator": {
+        "vevs": 2
+      }
+    },
+    "Salapao": {
+      "Operator": {
+        "Tun1": 10
+      }
+    },
+    "HYPA HYPA Esports": {
+      "Operator": {
+        "Ayumiii": 45,
+        "bes": 11,
+        "poly": 15,
+        "babytz": 8,
+        "Alluka": 10
+      }
+    },
+    "Kimmy's Kitchen": {
+      "Operator": {
+        "tess": 1,
+        "kikowo": 2
+      }
+    },
+    "Kitty Nya Nya": {
+      "Operator": {
+        "adl": 22,
+        "biubiu1": 2,
+        "Naturale": 2,
+        "olulu": 5
+      }
+    },
+    "MAD Army": {
+      "Operator": {
+        "Muffyn": 14,
+        "Felce": 2,
+        "JinNy": 2,
+        "kitkatwc": 2
+      }
+    },
+    "Xipto Esports": {
+      "Odin": {
+        "kon": 2,
+        "capriciouS": 4,
+        "grahams": 4
+      },
+      "Operator": {
+        "kon": 30,
+        "capriciouS": 6,
+        "yxqme": 19,
+        "grahams": 19,
+        "piety": 9
+      }
+    },
+    "Nekoma Club": {
+      "Operator": {
+        "Zaki2d": 4,
+        "Jia": 6,
+        "Temai": 2
+      }
+    },
+    "Artificial Intelligence": {
+      "Odin": {
+        "trushi": 2
+      },
+      "Operator": {
+        "aneXcks": 2,
+        "emm": 2,
+        "trushi": 14,
+        "huga": 2
+      }
+    },
+    "Frog Womp": {
+      "Operator": {
+        "Slandy": 8,
+        "marceline": 16,
+        "lidyuh": 2,
+        "misu": 2,
+        "Jazzyk1ns": 2,
+        "melya": 2
+      }
+    },
+    "Equinox": {
+      "Odin": {
+        "harper": 15
+      },
+      "Operator": {
+        "colby": 8
+      }
+    },
+    "^-^": {
+      "Odin": {
+        "Valusia": 2
+      },
+      "Operator": {
+        "alby": 5,
+        "Valusia": 3,
+        "Biffy": 4,
+        "Sythrine": 19,
+        "snackb0x": 5,
+        "Ballooncat": 6
+      }
+    },
+    "YDZ Black": {
+      "Odin": {
+        "Cloudzzys": 6,
+        "novaa": 8,
+        "Luna4": 37,
+        "cuteasa": 4,
+        "rover": 6
+      },
+      "Operator": {
+        "Luna4": 4,
+        "Cloudzzys": 10,
+        "cuteasa": 2,
+        "novaa": 4
+      }
+    },
+    "Mak N Cheese": {
+      "Operator": {
+        "Starlight": 2,
+        "Logic": 6,
+        "Elab0rate": 32,
+        "caydia": 1
+      },
+      "Odin": {
+        "Raven Rawr": 2
+      }
+    },
+    "Alliance Angels": {
+      "Odin": {
+        "speqKR": 8,
+        "enderz2": 2
+      },
+      "Operator": {
+        "Hyungwonho": 6,
+        "risorah666": 4,
+        "aurelia": 11,
+        "speqKR": 2,
+        "enderz2": 2
+      }
+    },
+    "100 Thieves GC": {
+      "Operator": {
+        "melya": 15,
+        "marceline": 10,
+        "Jazzyk1ns": 8,
+        "Slandy": 4,
+        "lidyuh": 6,
+        "scaryshark": 23,
+        "terror": 8,
+        "misu": 2
+      },
+      "Odin": {
+        "Jazzyk1ns": 2,
+        "Slandy": 24,
+        "melya": 1,
+        "lidyuh": 2,
+        "misu": 2,
+        "terror": 3
+      }
+    },
+    "Blue Otter GC": {
+      "Odin": {
+        "harper": 25,
+        "colby": 13,
+        "Bob": 6,
+        "cia": 6,
+        "vanitas": 2,
+        "avery": 12,
+        "oasis": 2,
+        "cyn": 2
+      },
+      "Operator": {
+        "oasis": 44,
+        "harper": 19,
+        "colby": 21,
+        "Bob": 20,
+        "vanitas": 8,
+        "cia": 4,
+        "may2": 10,
+        "battison": 35,
+        "cyn": 18,
+        "avery": 22
+      }
+    },
+    "Tenax GC": {
+      "Operator": {
+        "r0sie": 2,
+        "jeje": 2,
+        "seal1": 7,
+        "evil eli": 2
+      }
+    },
+    "Paintress": {
+      "Operator": {
+        "erin": 2,
+        "Setrez": 2
+      }
+    },
+    "Não estamos aqui": {
+      "Odin": {
+        "Lolo": 18,
+        "lule": 4,
+        "bia": 2,
+        "Theozy": 1
+      },
+      "Operator": {
+        "Theozy": 2
+      }
+    },
+    "Asterisk Women": {
+      "Operator": {
+        "eluwu": 6,
+        "twirly": 4,
+        "CasperR": 2
+      }
+    },
+    "Kiri Magenta": {
+      "Operator": {
+        "bunnybee": 26,
+        "terror": 12,
+        "korosu": 4,
+        "nmutuA": 2
+      },
+      "Odin": {
+        "calsushi": 4
+      }
+    },
+    "AlQadsiah Corals": {
+      "Operator": {
+        "Anita": 6,
+        "Felipa": 2,
+        "Anva": 4
+      }
+    },
+    "Nova Esports GC": {
+      "Operator": {
+        "icebox": 2,
+        "Clem": 8
+      }
+    },
+    "Beta Division GC": {
+      "Operator": {
+        "sarah66": 16,
+        "erin": 2,
+        "Setrez": 2,
+        "Destiny": 4
+      },
+      "Odin": {
+        "47Star": 1
+      }
+    },
+    "quero injustiça": {
+      "Operator": {
+        "luiza": 5,
+        "biazik": 13,
+        "blu": 2,
+        "Jenniffer": 11
+      }
+    },
+    "Gênias do Bem": {
+      "Operator": {
+        "lissA": 9,
+        "srN": 34,
+        "allie": 16,
+        "sayuri": 12,
+        "vii": 22
+      }
+    },
+    "Aura Farming": {
+      "Operator": {
+        "Thommy": 7,
+        "Fracarissa": 2
+      }
+    },
+    "OUROBOROS": {
+      "Operator": {
+        "Lendary": 26,
+        "Natasha05": 8,
+        "Ivy1": 6,
+        "phobia": 6,
+        "kalitA": 4
+      }
+    },
+    "Barões da Academia": {
+      "Operator": {
+        "nonee": 15,
+        "Albaladejo": 2,
+        "m4nd": 8,
+        "patip": 2,
+        "daiki": 2,
+        "jelly": 7,
+        "joojina": 2,
+        "bizerra": 2
+      },
+      "Odin": {
+        "m4nd": 2
+      }
+    },
+    "Olimpo Gold": {
+      "Odin": {
+        "Lolo": 157,
+        "Lied": 6,
+        "Lupe": 25,
+        "Theozzy": 14,
+        "Pinky D": 5,
+        "Saikiwi": 5
+      },
+      "Operator": {
+        "Theozzy": 20,
+        "Lied": 29,
+        "Pinky D": 16,
+        "Lolo": 2,
+        "Lupe": 14,
+        "wintery": 18,
+        "Saikiwi": 6
+      }
+    },
+    "Looking For Laburo GC": {
+      "Operator": {
+        "Saikiwi": 6,
+        "Hinatita": 114,
+        "Overthink": 2,
+        "azul": 18,
+        "m4nd": 5,
+        "Nini": 3,
+        "sbuj": 6,
+        "katie": 5
+      },
+      "Odin": {
+        "Saikiwi": 3
+      }
+    },
+    "Fusion": {
+      "Operator": {
+        "BUFFALA": 8,
+        "GuterWoman": 12,
+        "Atisca": 45,
+        "Xaan": 6,
+        "Temai": 2,
+        "Kyujin": 17,
+        "meL2": 25,
+        "Shuba Pato": 15,
+        "CHURRITOS": 36
+      },
+      "Odin": {
+        "Vefa": 2,
+        "Kyujin": 2,
+        "GuterWoman": 3,
+        "Shuba Pato": 2
+      }
+    },
+    "ALTERNATE aTTaX Ruby": {
+      "Operator": {
+        "Jade1": 13,
+        "PuriTy": 49,
+        "caelia": 12,
+        "Karina": 8,
+        "Blossi": 13,
+        "gaia": 24
+      },
+      "Odin": {
+        "PuriTy": 2
+      }
+    },
+    "Gentle Mates (2)": {
+      "Operator": {
+        "wens": 26,
+        "Marti": 55,
+        "Nami": 19,
+        "berryx": 97,
+        "tokameite": 12
+      },
+      "Odin": {
+        "Marti": 1
+      }
+    },
+    "Wadadaa": {
+      "Operator": {
+        "StarBound": 206,
+        "Australis": 18,
+        "PowerPixele": 22,
+        "joona": 8,
+        "bunnybee": 27
+      },
+      "Odin": {
+        "StarBound": 2,
+        "PowerPixele": 17,
+        "joona": 6,
+        "bunnybee": 1
+      }
+    },
+    "Maui Wowie": {
+      "Operator": {
+        "habibti": 4,
+        "maple": 7,
+        "colby": 2,
+        "Aniemal": 2
+      }
+    },
+    "Evictix GC": {
+      "Operator": {
+        "jia2": 6,
+        "evil eli": 4,
+        "ch0mpy": 2
+      },
+      "Odin": {
+        "elfonshelf": 6,
+        "evil eli": 2
+      }
+    },
+    "oi posso fala": {
+      "Operator": {
+        "Albaladejo": 10,
+        "gabe": 12,
+        "lay": 6,
+        "wintery": 2,
+        "luiza": 2
+      },
+      "Odin": {
+        "Albaladejo": 1
+      }
+    },
+    "Pão com Rato": {
+      "Odin": {
+        "luyta": 2,
+        "Natasha05": 1
+      },
+      "Operator": {
+        "Natasha05": 18,
+        "Ivy1": 4,
+        "Lendary": 43,
+        "luyta": 4,
+        "kalitA": 2,
+        "vii": 2,
+        "lay": 5,
+        "hehehellen": 8
+      }
+    },
+    "Forged To Shine": {
+      "Operator": {
+        "iovanA": 11,
+        "killa": 2,
+        "mor3Na": 4,
+        "LuMi": 2
+      }
+    },
+    "malvadinhas 3.0": {
+      "Operator": {
+        "yDrezim": 2,
+        "Shizue": 2
+      }
+    },
+    "Evil Geniuses (2)": {
+      "Operator": {
+        "vii": 6,
+        "lissA": 23,
+        "sayuri": 8,
+        "srN": 32,
+        "allie": 1,
+        "biazik": 2
+      },
+      "Odin": {
+        "allie": 6,
+        "biazik": 9
+      }
+    },
+    "Puppy Thieves": {
+      "Operator": {
+        "zoriental": 22,
+        "scaryshark": 16,
+        "miyara": 14,
+        "terror": 11,
+        "SaintClaws": 33
+      },
+      "Odin": {
+        "terror": 5,
+        "miyara": 8,
+        "SaintClaws": 1,
+        "zoriental": 2
+      }
+    },
+    "Auraboros": {
+      "Operator": {
+        "winter3": 18,
+        "aki": 2,
+        "m0narcS": 2
+      },
+      "Odin": {
+        "svv": 2,
+        "m0narcS": 6
+      }
+    },
+    "HyperSpeed Golden": {
+      "Operator": {
+        "lovergirl": 6,
+        "pangolin": 38,
+        "always": 2,
+        "ruincrest": 2
+      },
+      "Odin": {
+        "Luna1": 6,
+        "ruincrest": 2,
+        "lovergirl": 6,
+        "KrossUnity": 1,
+        "always": 2
+      }
+    },
+    "SEN Otters": {
+      "Operator": {
+        "battison": 25,
+        "cyn": 5,
+        "avery": 5,
+        "may2": 8,
+        "oasis": 14,
+        "invert": 14
+      },
+      "Odin": {
+        "cyn": 4,
+        "oasis": 3,
+        "avery": 66,
+        "may2": 11,
+        "invert": 4
+      }
+    },
+    "SwimTrek Blue": {
+      "Odin": {
+        "glowstick": 69,
+        "Bob": 5,
+        "K0rupt": 14,
+        "Esub 1": 2,
+        "femboy": 4
+      },
+      "Operator": {
+        "Bob": 93,
+        "CHAROD": 67,
+        "glowstick": 21,
+        "K0rupt": 18,
+        "Esub 1": 8,
+        "femboy": 9,
+        "zoriental": 2
+      }
+    },
+    "EMPIRE GC": {
+      "Operator": {
+        "peep": 6,
+        "cia": 4,
+        "c1apie": 15,
+        "qrthur": 2,
+        "sobersushi": 4
+      },
+      "Odin": {
+        "sobersushi": 4,
+        "qrthur": 2,
+        "peep": 11,
+        "c1apie": 4,
+        "cia": 2
+      }
+    },
+    "Monarch-X GC": {
+      "Operator": {
+        "blair": 26,
+        "kora": 8,
+        "SIMULACRA": 10,
+        "fate": 6
+      },
+      "Odin": {
+        "wlloh": 2
+      }
+    },
+    "Frost White": {
+      "Operator": {
+        "winter": 7,
+        "cloudzzy": 4,
+        "nova": 4,
+        "rina1": 2,
+        "melikecats": 3
+      },
+      "Odin": {
+        "nova": 16,
+        "rina1": 6,
+        "melikecats": 2,
+        "cloudzzy": 2
+      }
+    },
+    "SaD GC": {
+      "Operator": {
+        "sayfposting": 9,
+        "Miku": 8,
+        "snackbox": 3,
+        "Rosetta": 1,
+        "Esub 2": 2,
+        "Sekkya": 6
+      },
+      "Odin": {
+        "calsushi": 4,
+        "Esub 2": 1
+      }
+    },
+    "Gen.G GC": {
+      "Operator": {
+        "miNt": 19,
+        "332": 28,
+        "Yamzzi": 8,
+        "DaNa": 17,
+        "h4ste": 2
+      }
+    },
+    "Meikai Dolls": {
+      "Operator": {
+        "Miu": 13,
+        "ReZet": 10,
+        "haby": 10,
+        "BIBI": 4,
+        "f1yk": 17
+      },
+      "Odin": {
+        "BIBI": 6
+      }
+    },
+    "ZennIT Orange": {
+      "Operator": {
+        "ikyoo": 77,
+        "cabbit": 2,
+        "Sucette": 14,
+        "matriix": 27,
+        "valone": 12
+      }
+    },
+    "Barça eSports": {
+      "Operator": {
+        "Annie": 10,
+        "Miyori": 56,
+        "Lyda": 10,
+        "Devilasxa": 4,
+        "Toki": 4
+      }
+    },
+    "FOKUS Sakura": {
+      "Operator": {
+        "strahlen": 4,
+        "star": 18,
+        "addi": 5
+      },
+      "Odin": {
+        "addi": 11,
+        "strahlen": 4
+      }
+    },
+    "MVSK Treasure": {
+      "Operator": {
+        "Zoue": 23,
+        "rotten1": 4,
+        "logic1": 2,
+        "Snowy": 6,
+        "swerve": 2
+      },
+      "Odin": {
+        "logic1": 4,
+        "Zoue": 2,
+        "rotten1": 4,
+        "swerve": 14,
+        "Snowy": 3
+      }
+    },
+    "Uwinks": {
+      "Operator": {
+        "Dia": 4,
+        "ninnikumrn": 4,
+        "R4M": 2,
+        "DOHEE": 2,
+        "nekop4nchan": 1
+      }
+    },
+    "AB3 Esports (2)": {
+      "Odin": {
+        "Xirxia": 10,
+        "LiNLiN": 8,
+        "xalleby": 3
+      },
+      "Operator": {
+        "xalleby": 2,
+        "DrealeXJ": 2,
+        "Gray": 2
+      }
+    },
+    "Daruma Synergy": {
+      "Odin": {
+        "Nini": 2,
+        "Thommy": 2,
+        "Flop1na": 1
+      },
+      "Operator": {
+        "GenSsj": 2,
+        "Rynoa": 2
+      }
+    },
+    "Angels of Delusion": {
+      "Operator": {
+        "Crona": 80,
+        "caroly": 1,
+        "savi": 6
+      },
+      "Odin": {
+        "Vyn": 4
+      }
+    },
+    "Uchihas": {
+      "Operator": {
+        "golden2": 34,
+        "Overthink": 18,
+        "Krysme": 6,
+        "Ivy1": 4,
+        "Albaladejo": 4
+      },
+      "Odin": {
+        "Ivy1": 1,
+        "golden2": 4
+      }
+    },
+    "Made In Brazil": {
+      "Odin": {
+        "waved": 2,
+        "melissa": 8
+      },
+      "Operator": {
+        "bstrdd": 53,
+        "waved": 2,
+        "conir": 6,
+        "melissa": 1
+      }
+    },
+    "the luizas": {
+      "Operator": {
+        "gabe": 8,
+        "luyta": 2,
+        "blu": 4,
+        "sarah66": 8,
+        "luiza": 2
+      }
+    },
+    "Arashi": {
+      "Operator": {
+        "ayumi": 2,
+        "katie": 12,
+        "Ninii": 2
+      }
+    },
+    "Stray Cats": {
+      "Operator": {
+        "xalleby": 4,
+        "DrealeXJ": 4
+      }
+    },
+    "Low Cortisol": {
+      "Operator": {
+        "Overthink": 4,
+        "Ivy1": 2,
+        "Krysme": 2
+      }
+    },
+    "Stray Cats (2)": {
+      "Odin": {
+        "Clapie": 2
+      },
+      "Operator": {
+        "LiNLiN": 4,
+        "xalleby": 15,
+        "r0sie": 4,
+        "Clapie": 3,
+        "Gray": 2
+      }
+    },
+    "DRX Academy GC": {
+      "Operator": {
+        "Festival": 2,
+        "ProMetheus": 13,
+        "ZIAN": 3,
+        "Hidden": 3
+      },
+      "Odin": {
+        "HestiA": 4,
+        "ZIAN": 5,
+        "Hidden": 2
+      }
+    },
+    "SUZ": {
+      "Operator": {
+        "Ming": 1
+      }
+    },
+    "Cloud9 GC": {
+      "Operator": {
+        "marceline": 50,
+        "yunie": 23,
+        "leelee": 6,
+        "gia": 14,
+        "sarie": 2
+      },
+      "Odin": {
+        "marceline": 3,
+        "gia": 2
+      }
+    },
+    "The Spiders": {
+      "Operator": {
+        "bunnybee": 4,
+        "scaryshark": 4
+      }
+    },
+    "Los Chudeles": {
+      "Operator": {
+        "jid": 6,
+        "mochimei": 2
+      }
+    },
+    "HIMMERS": {
+      "Operator": {
+        "colby": 6,
+        "Slandy": 2,
+        "ennui": 5,
+        "yuhan": 2
+      },
+      "Odin": {
+        "cleiYo": 5,
+        "ennui": 2,
+        "yuhan": 2
+      }
+    }
+  },
+  "rounds_indexed": 1722776,
+  "rounds_per_team": {
+    "Evil Geniuses": 16360,
+    "LOUD (1)": 15740,
+    "MIBR (1)": 23820,
+    "100 Thieves": 19060,
+    "2GAME eSports": 11100,
+    "FURIA": 11020,
+    "NRG": 20550,
+    "Cloud9": 19280,
+    "KRÜ Esports": 18060,
+    "Sentinels": 30420,
+    "Leviatán Esports": 16840,
+    "G2 Esports": 30700,
+    "MIBR (2)": 44220,
+    "Kiwizitos": 2520,
+    "Team Leveling": 1880,
+    "Caramelin": 2120,
+    "Corinthians Esports (2)": 21570,
+    "GG GC": 4180,
+    "Team Liquid Visa": 45800,
+    "Vila das Flores V2": 5920,
+    "Zen Esports (2)": 22640,
+    "VISA KRÜ Blaze": 44250,
+    "Las Cabras GC": 13720,
+    "Prasso Clan": 6470,
+    "University War": 24520,
+    "Leviatan": 33710,
+    "MIX": 6780,
+    "HellGuardians Esports": 10390,
+    "Bon Bon Bum": 24822,
+    "Fusion X": 18778,
+    "Nos Sweat Blossom": 28142,
+    "1UP Esports": 4752,
+    "MYVRA": 34650,
+    "Akave Esports": 33842,
+    "KTANA GC": 8300,
+    "Antares Esports": 7946,
+    "LILAX": 1636,
+    "Team Falcons Vega": 14140,
+    "Precision Power Quickness": 5460,
+    "ascend": 4960,
+    "ECHO Aura": 840,
+    "LUX GC": 2000,
+    "FULL SENSE Catz": 800,
+    "MAD Army": 7320,
+    "Stellae Gaming (2)": 4820,
+    "Ainda estamos aqui": 6980,
+    "RET": 3780,
+    "2Game": 18260,
+    "Shopify Rebellion Gold": 32120,
+    "Catnappers": 2680,
+    ":3": 25650,
+    "Fisher Fumblers": 5700,
+    "Hakikimori GC ": 10398,
+    "Teevee": 22230,
+    "Wadada": 18320,
+    "Berzerkers Dawn": 5240,
+    "FlyQuest Red": 30470,
+    "Evolution": 4040,
+    "YFP X": 16620,
+    "kessoku band": 3820,
+    "Aussie & Friends": 8640,
+    "Prosperity X": 3940,
+    "Overkill": 740,
+    "Teddy Tactics": 5820,
+    "Ghost Gaming": 33094,
+    "DRX Changers": 7775,
+    "EOTO": 12255,
+    "FENNEL HOTELAVA": 15490,
+    "Ninetails": 18765,
+    "CNE GC": 3466,
+    "Team Heretics": 1630,
+    "Paper Rex": 7740,
+    "Bilibili Gaming": 3580,
+    "Team Liquid": 3924,
+    "WOLVES ESPORTS": 6990,
+    "Gen.G": 5100,
+    "Xi Lai Gaming": 1500,
+    "Rex Regum Qeon": 2000,
+    "Fnatic": 8390,
+    "SK Nebula": 23180,
+    "BLVKHVND": 1240,
+    "Karmine Corp GC": 21945,
+    "Twisted Minds Orchid": 19010,
+    "GIANTX (2)": 31706,
+    "G2 Gozen": 28270,
+    "Polar Squad Esports": 21392,
+    "Gold Evictix": 6340,
+    "Nekoma Club": 6360,
+    "Legiowon": 10404,
+    "Curralzinho": 2240,
+    "Ballerina Cappucina": 3380,
+    "Team Brave Soldiers (2)": 8430,
+    "REIGNITE Lily": 6755,
+    "SOLEIL GAMING GC": 5000,
+    "Delight GC": 2570,
+    "Meteor": 4205,
+    "Sasanqua": 7625,
+    "TSG GC": 4848,
+    "Eternal Valor Esports": 1400,
+    "KISS": 4600,
+    "Divine ": 3020,
+    "Salapao": 3380,
+    "HYPA HYPA Esports": 6290,
+    "Kimmy's Kitchen": 1620,
+    "Kitty Nya Nya": 2300,
+    "Xipto Esports": 11550,
+    "Alliance Angels": 4510,
+    "Artificial Intelligence": 5180,
+    "Frog Womp": 2240,
+    "Equinox": 2500,
+    "Tenax GC": 6468,
+    "^-^": 6494,
+    "YDZ Black": 6600,
+    "Mak N Cheese": 5300,
+    "100 Thieves GC": 12260,
+    "Blue Otter GC": 16595,
+    "Paintress": 1400,
+    "Não estamos aqui": 1520,
+    "Rising Esports GC": 1540,
+    "Asterisk Women": 1520,
+    "Kiri Magenta": 3610,
+    "AlQadsiah Corals": 860,
+    "Nova Esports GC": 2590,
+    "Beta Division GC": 5280,
+    "Gênias do Bem": 8030,
+    "quero injustiça": 3290,
+    "Aura Farming": 1680,
+    "Barões da Academia": 4040,
+    "OUROBOROS": 2840,
+    "Olimpo Gold": 13692,
+    "Looking For Laburo GC": 16365,
+    "Fusion": 15964,
+    "ALTERNATE aTTaX Ruby": 8760,
+    "Gentle Mates (2)": 16710,
+    "Wadadaa": 11315,
+    "Maui Wowie": 1640,
+    "Evictix GC": 2860,
+    "oi posso fala": 4610,
+    "Pão com Rato": 11630,
+    "Forged To Shine": 2860,
+    "malvadinhas 3.0": 3140,
+    "Evil Geniuses (2)": 8220,
+    "Puppy Thieves": 7164,
+    "MVSK Treasure": 6500,
+    "Auraboros": 5300,
+    "HyperSpeed Golden": 3810,
+    "SEN Otters": 9680,
+    "Frost White": 5040,
+    "SwimTrek Blue": 9120,
+    "Monarch-X GC": 4964,
+    "SaD GC": 5300,
+    "EMPIRE GC": 5140,
+    "Gen.G GC": 7200,
+    "SUZ": 3745,
+    "Meikai Dolls": 4405,
+    "FOKUS Sakura": 7720,
+    "ZennIT Orange": 10430,
+    "Barça eSports": 10740,
+    "Uwinks": 2525,
+    "AB3 Esports (2)": 2220,
+    "Daruma Synergy": 4630,
+    "Angels of Delusion": 3770,
+    "Uchihas": 6680,
+    "Arashi": 3480,
+    "the luizas": 5490,
+    "Made In Brazil": 8715,
+    "Stray Cats": 2060,
+    "Low Cortisol": 1835,
+    "Stray Cats (2)": 1820,
+    "DRX Academy GC": 2795,
+    "Cloud9 GC": 8850,
+    "ROSO GC": 720,
+    "The Spiders": 940,
+    "Revitalize GC": 780,
+    "Los Chudeles": 800,
+    "HIMMERS": 1240
+  },
+  "series_scanned": 857
+}
